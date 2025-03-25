@@ -8,7 +8,8 @@ https://github.com/nbanb/fbx-delta-nba_bash_api.sh/tree/nbanb-freebox-api#quick-
 https://github.com/nbanb/fbx-delta-nba_bash_api.sh/tree/nbanb-freebox-api?tab=readme-ov-file#QSFULLEX
 
 ### Access QUICK START documentation in FRENCH:
-https://forum.universfreebox.com/viewtopic.php?p=808696#808696
+https://github.com/nbanb/fbx-delta-nba_bash_api.sh/wiki/%5BFRENCH-QUICK-START%5D-Quick-Start-en-Fran%C3%A7ais
+
 
 <br />
 <br />
