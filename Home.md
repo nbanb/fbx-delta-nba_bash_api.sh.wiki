@@ -41,3 +41,11 @@ https://github.com/nbanb/fbx-delta-nba_bash_api.sh?tab=readme-ov-file#login-func
 
 ### Grant application access:
 https://github.com/nbanb/fbx-Delta-nba_bash_api.sh?tab=readme-ov-file#GRANTAXX
+
+
+<br />
+<br />
+
+## FULL DOCUMENTATION:
+https://github.com/nbanb/fbx-delta-nba_bash_api.sh/blob/nbanb-freebox-api/README.md
+###### And read the code and its comments...
