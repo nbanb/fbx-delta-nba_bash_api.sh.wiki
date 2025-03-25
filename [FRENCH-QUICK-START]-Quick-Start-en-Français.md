@@ -471,7 +471,7 @@ Ici on peut omettre les valeurs de FREEBOX_LAN_URL="" et FREEBOX_LAN_CACERT="" c
 ### B) Pour ceux qui utilisent un nom de domaine privé custom (ex: fbx.fbx.lan) sur leur réseau local:
 
 
-Réaliser les étapes du **CAS GÉNÉRAL** précédent de 1) à 6)
+Réaliser les étapes du **CAS GÉNÉRAL** de 1) à 6)
 
 - 3 paramètres à configurer au point 3 (vérifier que ITALY=no): 
 ```bash
@@ -489,7 +489,7 @@ Si vous avez installé dans le magasin de certificat de la machine le root certi
 ### C) Pour ceux qui utilisent un nom de domaine public fourni par Free du type ghk7vxj.fbxos.fr pour accès à la freebox depuis internet:
 
 
-Réaliser les étapes du **CAS GÉNÉRAL** précédent de 1) à 6)
+Réaliser les étapes du **CAS GÉNÉRAL** de 1) à 6)
 
 - 2 paramètres à configurer au point 3 (vérifier que ITALY=no et que FREEBOX_WAN_CACERT="" ** + rajoutez le port d'écoute de la freebox dans l'URL (par ex: ':4011')**): 
 ```bash
@@ -507,7 +507,7 @@ Ici on peut omettre la valeur de FREEBOX_WAN_CACERT car le root certificate de l
 ### D) Pour ceux qui utilisent un nom de domaine public acheté du type my-public-domain.net pour accès à la freebox depuis internet:
 
 
-Réaliser les étapes du **CAS GÉNÉRAL** précédent de 1) à 6)
+Réaliser les étapes du **CAS GÉNÉRAL** de 1) à 6)
 
 - 3 paramètres à configurer au point 3 (vérifier que ITALY=no  ** + rajoutez le port d'écoute de la freebox dans l'URL (par ex: ':4011')**): 
 ```bash
@@ -525,7 +525,7 @@ Si vous avez installé dans le magasin de certificat de la machine le root certi
 ### E) Pour ceux qui utilisent un nom de domaine public acheté du type my-public-domain.net pour accès à la freebox depuis internet avec un certificat PAYANT dont l'authorité de certification (CA) est déjà installée dans le magasin de certificat de la machine (par ex Mozilla / NSS database ou un paquet comme ca-certificates) :
 
 
-Réaliser les étapes du **CAS GÉNÉRAL** précédent de 1) à 6)
+Réaliser les étapes du **CAS GÉNÉRAL** de 1) à 6)
 
 - 2 paramètres à configurer au point 3 (vérifier que ITALY=no et que FREEBOX_WAN_CACERT=""  ** + rajoutez le port d'écoute de la freebox dans l'URL (par ex: ':4011')**): 
 ```bash
