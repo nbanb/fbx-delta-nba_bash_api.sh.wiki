@@ -28,7 +28,7 @@ $ curl -L https://raw.githubusercontent.com/nbanb/fbx-delta-nba_bash_api.sh/refs
 --------------------------------------------
 ### 3) paramétrage de la library :
 
-#### a) modifiez la valeur _APP_PASSWORD=""
+#### 3.a) modifiez la valeur _APP_PASSWORD=""
 ```bash
 $ cd ~/freebox-api
 $ sed -i 's/^_APP_PASSWORD=""/_APP_PASSWORD="MySTRONGpassword"/' ./fbx-delta-nba_bash_api.sh 
