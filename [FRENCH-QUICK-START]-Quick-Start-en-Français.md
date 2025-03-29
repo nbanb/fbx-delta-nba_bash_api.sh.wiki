@@ -319,7 +319,7 @@ $ ...
 
 
 
-## CAS MAFREEBOX.FFEEBOX.FR
+## CAS MAFREEBOX.FREEBOX.FR
 
 ----------------------
 
@@ -438,7 +438,7 @@ $ list_fbx_access
 ```
 
 
-## FIN DU CAS MAFREEBOX.FFEEBOX.FR
+## FIN DU CAS MAFREEBOX.FREEBOX.FR
 
 <br />
 <br />
@@ -455,7 +455,7 @@ $ list_fbx_access
 ### A) Pour ceux qui utilisent le nom de domaine privé mafreebox.freebox.fr sur leur réseau local:
 
 
-Réaliser les étapes du  **CAS MAFREEBOX.FFEEBOX.FR** de 1) à 6)
+Réaliser les étapes du  **CAS MAFREEBOX.FREEBOX.FR** de 1) à 6)
 
 - 1 seul paramètre à configurer au point 3 (vérifier que ITALY=no): 
 ```bash
@@ -588,7 +588,7 @@ FREEBOX_LAN_URL="https://fbx.fbx.lan"
 ILIADBOX_LAN_URL=""
 
 # Freebox WAN URL (optional, will be used if set)
-# This option require you add a local domain name and a private certificate 
+# This option require you add a public domain name and an associated certificate 
 # in your freebox / iliadbox in FreeboxOS> parameters > domain names
 # NB: This option MUST be null: "" or commented if you do not use it 
 # NB: Working the same way for ILIADBOX_WAN_URL
