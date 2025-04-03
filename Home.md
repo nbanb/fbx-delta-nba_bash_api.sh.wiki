@@ -10,6 +10,8 @@ https://github.com/nbanb/fbx-delta-nba_bash_api.sh/tree/nbanb-freebox-api?tab=re
 ### Access QUICK START documentation in FRENCH:
 https://github.com/nbanb/fbx-delta-nba_bash_api.sh/wiki/%5BFRENCH-QUICK-START%5D-Quick-Start-en-Fran%C3%A7ais
 
+### I HAVE A WINDOWS COMPUTER => I DON'T HAVE BASH
+https://github.com/nbanb/fbx-delta-nba_bash_api.sh/wiki/I-HAVE-A-WINDOWS-COMPUTER-%E2%80%90-NO-BASH
 
 <br />
 <br />
